@@ -8,3 +8,7 @@
 ## Versão 3
 publicada
 Erro corrigido, site verde
+
+## Versão 5 publicada em 28/11
+[x] Alterada a cor de fundo para azul (blue) 28/11.
+
