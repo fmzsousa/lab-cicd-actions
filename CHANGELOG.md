@@ -1,3 +1,10 @@
+## Versão Final
+29/11/2026 (fim de vida)
+Motivo: fim da disciplina / encerramento do laboratório
+Aviso: mensagem no próprio site
+Dados: o código fica no repositório
+Substituto: nenhum
+
 # Histórico de versões
 
 ## Versão 4 - planejada
